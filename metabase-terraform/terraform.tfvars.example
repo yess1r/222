@@ -1,0 +1,13 @@
+# Copy to terraform.tfvars and adjust as needed.
+# Do NOT commit terraform.tfvars if it contains sensitive values.
+
+project_name = "metabase"
+environment  = "dev"
+aws_region   = "ap-southeast-1"
+
+# Production recommendations:
+# db_instance_class      = "db.t4g.medium"
+# db_multi_az            = true
+# db_deletion_protection = true
+# metabase_desired_count = 2
+# acm_certificate_arn    = "arn:aws:acm:ap-southeast-1:123456789012:certificate/..."
